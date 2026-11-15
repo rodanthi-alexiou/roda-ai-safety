@@ -1,5 +1,9 @@
+---
+title: Roda's AI Safety Playground
+description: Small AI safety learning experiments and a visual question atlas.
+---
 
-# Roda's AI Safety Playground
+## Roda's AI Safety Playground
 
 A personal learning space for exploring AI safety papers through small,
 reproducible Python/Jupyter experiments. The aim is to understand core issues,
@@ -14,6 +18,22 @@ evidence that a system is safe.
 
 ![Homer Simpson at a nuclear control panel: "Safe in the hands of AI. Wait a minute... AI don't have hands!"](assets/ai-safety-meme.png)
 
+
+## Visual atlas
+
+[Open the AI Safety Atlas](https://rodanthi-alexiou.github.io/roda-ai-safety/)
+to explore research questions, agent-security issues, defenses, and testing methods.
+The visual is also available locally in
+[AI Safety Atlas.html](visual/AI%20Safety%20Atlas.html).
+
+The [Pages workflow](.github/workflows/publish-atlas.yml) publishes only that HTML
+file as `index.html`, unchanged. No other repository files are included in the
+site artifact. Keep the atlas itself free of private information.
+
+With Pages set to GitHub Actions, deployment runs when the atlas or workflow
+changes are pushed to `main`. You can also run **Publish AI Safety Atlas** manually
+from the Actions tab, selecting `main`. Other branches cannot deploy through this
+workflow.
 
 ## Start here
 
